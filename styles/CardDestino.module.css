@@ -1,0 +1,29 @@
+.card {
+  border: 1px solid #e5e7eb;
+  padding: 1rem;
+  text-align: center;
+  border-radius: 12px;
+  background: #fff;
+  transition: transform 120ms ease, box-shadow 120ms ease;
+  display: flex;
+  flex-direction: column;
+}
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0,0,0,.06);
+}
+.image {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: 10px;
+}
+.title {
+  margin: .75rem 0 .5rem;
+  font-size: 1.1rem;
+}
+.link {
+  margin-top: auto;
+  font-weight: 700;
+  align-self: center;
+}

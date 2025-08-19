@@ -1,0 +1,10 @@
+.home {
+  text-align: center;
+  padding: 3rem 0;
+}
+.lead {
+  max-width: 700px;
+  margin: 0.75rem auto 1.5rem;
+  font-size: 1.1rem;
+  color: #444;
+}
